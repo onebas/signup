@@ -1,0 +1,139 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Marching Brush;
+    src: 
+        url("fonts/Marching\ Brush.woff2"),
+        url("fonts/Marching\ Brush.otf");
+}
+
+body{
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+img{
+    max-inline-size: 100%;
+    display: block;
+}
+
+.leftBar{
+    min-width: 30vw;
+    background-image: url("images/background.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+.rightBar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    background-color: #f9fafb;
+}
+
+.hero{
+    display:flex;
+    background-color: rgba(0, 0, 0, 0.5);
+    height:20%;
+    justify-content: center;
+    position: relative;
+    top: 10rem;
+}
+
+.credit{
+    position: fixed;
+    top: 95vh;
+    left: 5vw;
+    color: #FFF;
+}
+
+a{
+    color: #FFF;
+
+}
+#slogan{
+    align-self: center;
+    color: white;
+    font-family: "Marching Brush", Arial, Helvetica, sans-serif;
+    font-size: 64px;
+}
+
+form{
+    width: 100%;
+    background-color: #FFFFFF;
+}
+
+p{
+    padding: 16px;
+    font-weight: 500;
+    font-size: 1.25rem;
+}
+
+.inputform{
+    box-shadow: 0 8px 16px  rgb(141, 140, 140);
+    padding: 64px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+button{
+    background-color: #240e05;
+    border: 1px solid #240e05;
+    border-radius: 12px;
+    padding: 16px 32px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 16px;
+    margin-left: 16px;
+
+}
+
+
+input{
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    padding: 4px;
+}
+
+input[type="password"]:invalid{
+    border: 1px solid rgb(196, 110, 110);
+}
+
+input:focus{
+    border: 1px solid #240e05;
+    box-shadow: 4px 5px 3px rgb(216, 216, 216);
+
+}
+
+.first,
+.last,
+.mail,
+.num,
+.password,
+.confirmation{
+    display: flex;
+    flex-direction: column;
+    margin-right: 64px;
+
+}
+
+.name,
+.information,
+.passinp{
+    display: flex;
+}
+
+span{
+    color: red;
+}
